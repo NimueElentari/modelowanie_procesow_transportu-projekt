@@ -1,0 +1,16 @@
+format:
+  pdf:
+    documentclass: article
+    fontsize: 10pt
+    geometry:
+      - top=1.5cm
+      - bottom=1.5cm
+      - left=1.5cm
+      - right=1.5cm
+    linestretch: 0.9
+    include-in-header:
+      text: |
+        \usepackage{microtype}
+        \usepackage{titlesec}
+        \titlespacing*{\section}{0pt}{1.2ex}{0.6ex}
+        \titlespacing*{\subsection}{0pt}{1ex}{0.4ex}
