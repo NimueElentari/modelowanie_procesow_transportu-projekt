@@ -1,13 +1,13 @@
 format:
   pdf:
     documentclass: article
-    fontsize: 10pt
+    fontsize: 8pt
     geometry:
-      - top=1.5cm
-      - bottom=1.5cm
-      - left=1.5cm
-      - right=1.5cm
-    linestretch: 0.9
+      - top=1cm
+      - bottom=1cm
+      - left=1cm
+      - right=1cm
+    linestretch: 0.8
     include-in-header:
       text: |
         \usepackage{microtype}
